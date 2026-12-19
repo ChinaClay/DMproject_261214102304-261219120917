@@ -1,0 +1,41 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.vehicle.deviceManager'
+    compileSdk 28
+
+    defaultConfig {
+        applicationId "com.vehicle.deviceManager"
+        minSdk 28
+        targetSdk 28
+        versionCode 1
+        versionName "deviceManager"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+        debug {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    // UI 全部手写，无 XML layout，无 DataBinding
+    buildFeatures {
+        viewBinding false
+        dataBinding false
+    }
+}
+
+dependencies {
+    // 纯原生 Android SDK，零第三方依赖
+}
+
